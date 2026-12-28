@@ -1,0 +1,7 @@
+name: ara5898
+version: 1.0.0
+description: ARA 5898 Guide Observing Nights night sky agent (Crystal core, trilingual, local-first)
+authors:
+  - Allyson
+crystal: '>= 1.10.0'
+license: MIT
